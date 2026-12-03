@@ -19,6 +19,11 @@ namespace WinFormsApp1
         private void btnCE_Click(object sender, EventArgs e)
         {
             txtResult.Text = "0";
+        }
+
+        private void btnC_Click(object sender, EventArgs e)
+        {
+            txtResult.Text = "0";
 
             String f, s;
 
@@ -29,14 +34,17 @@ namespace WinFormsApp1
             s = "";
         }
 
-        private void btnC_Click(object sender, EventArgs e)
-        {
-            txtResult.Text = "0";
-        }
-
         private void btnDel_Click(object sender, EventArgs e)
         {
+            if (txtResult.Text.Length > 0)
+            {
+                txtResult.Text = txtResult.Text.Remove(txtResult.Text.Length - 1, 1);
+            }
 
+            if (txtResult.Text == "")
+            {
+                txtResult.Text = "0";
+            }
         }
 
         
