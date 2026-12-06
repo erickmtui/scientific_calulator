@@ -58,7 +58,7 @@
             btnSinh = new Button();
             btnx = new Button();
             btnCosh = new Button();
-            butnSqrt = new Button();
+            btnSqrt = new Button();
             btnPercent = new Button();
             btnCube = new Button();
             btnHex = new Button();
@@ -349,6 +349,7 @@
             btnSin.TabIndex = 25;
             btnSin.Text = "Sin";
             btnSin.UseVisualStyleBackColor = false;
+            btnSin.Click += btnSin_Click;
             // 
             // btnTan
             // 
@@ -361,6 +362,7 @@
             btnTan.TabIndex = 31;
             btnTan.Text = "Tan";
             btnTan.UseVisualStyleBackColor = false;
+            btnTan.Click += btnTan_Click;
             // 
             // btnLog
             // 
@@ -373,6 +375,7 @@
             btnLog.TabIndex = 31;
             btnLog.Text = "Log";
             btnLog.UseVisualStyleBackColor = false;
+            btnLog.Click += btnLog_Click;
             // 
             // btnCos
             // 
@@ -385,6 +388,7 @@
             btnCos.TabIndex = 31;
             btnCos.Text = "Cos";
             btnCos.UseVisualStyleBackColor = false;
+            btnCos.Click += btnCos_Click;
             // 
             // btnTanh
             // 
@@ -397,6 +401,7 @@
             btnTanh.TabIndex = 25;
             btnTanh.Text = "Tanh";
             btnTanh.UseVisualStyleBackColor = false;
+            btnTanh.Click += btnTanh_Click;
             // 
             // btnExp
             // 
@@ -409,6 +414,7 @@
             btnExp.TabIndex = 31;
             btnExp.Text = "Exp";
             btnExp.UseVisualStyleBackColor = false;
+            btnExp.Click += numOperators;
             // 
             // btnSinh
             // 
@@ -421,6 +427,7 @@
             btnSinh.TabIndex = 25;
             btnSinh.Text = "Sinh";
             btnSinh.UseVisualStyleBackColor = false;
+            btnSinh.Click += btnSinh_Click;
             // 
             // btnx
             // 
@@ -433,6 +440,7 @@
             btnx.TabIndex = 25;
             btnx.Text = "x²";
             btnx.UseVisualStyleBackColor = false;
+            btnx.Click += btn_x2_Click;
             // 
             // btnCosh
             // 
@@ -445,18 +453,20 @@
             btnCosh.TabIndex = 31;
             btnCosh.Text = "Cosh";
             btnCosh.UseVisualStyleBackColor = false;
+            btnCosh.Click += btnCosh_Click;
             // 
-            // butnSqrt
+            // btnSqrt
             // 
-            butnSqrt.BackColor = SystemColors.ButtonHighlight;
-            butnSqrt.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
-            butnSqrt.ForeColor = SystemColors.MenuHighlight;
-            butnSqrt.Location = new Point(575, 69);
-            butnSqrt.Name = "butnSqrt";
-            butnSqrt.Size = new Size(79, 56);
-            butnSqrt.TabIndex = 31;
-            butnSqrt.Text = "Sqrt";
-            butnSqrt.UseVisualStyleBackColor = false;
+            btnSqrt.BackColor = SystemColors.ButtonHighlight;
+            btnSqrt.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnSqrt.ForeColor = SystemColors.MenuHighlight;
+            btnSqrt.Location = new Point(575, 69);
+            btnSqrt.Name = "btnSqrt";
+            btnSqrt.Size = new Size(79, 56);
+            btnSqrt.TabIndex = 31;
+            btnSqrt.Text = "Sqrt";
+            btnSqrt.UseVisualStyleBackColor = false;
+            btnSqrt.Click += btnSqrt_Click;
             // 
             // btnPercent
             // 
@@ -469,6 +479,7 @@
             btnPercent.TabIndex = 25;
             btnPercent.Text = "%";
             btnPercent.UseVisualStyleBackColor = false;
+            btnPercent.Click += btnPercent_Click;
             // 
             // btnCube
             // 
@@ -481,6 +492,7 @@
             btnCube.TabIndex = 31;
             btnCube.Text = "x³";
             btnCube.UseVisualStyleBackColor = false;
+            btnCube.Click += btn_x3_Click;
             // 
             // btnHex
             // 
@@ -524,7 +536,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(689, 490);
             Controls.Add(btnCube);
-            Controls.Add(butnSqrt);
+            Controls.Add(btnSqrt);
             Controls.Add(btnLog_Inverse);
             Controls.Add(btnExp);
             Controls.Add(btnCosh);
@@ -595,7 +607,6 @@
         private Button button4;
         private Button button5;
         private Button btnTan;
-        private Button btnLog;
         private Button button8;
         private Button btnCos;
         private Button btnTanh;
@@ -603,9 +614,10 @@
         private Button btnSinh;
         private Button btnx;
         private Button btnCosh;
-        private Button butnSqrt;
+        private Button btnSqrt;
         private Button btnPercent;
         private Button btnHex;
         private Button btnBin;
+        private Button btnLog;
     }
 }
