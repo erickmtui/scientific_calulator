@@ -194,7 +194,28 @@ namespace WinFormsApp1
 
         private void btnPercent_Click(object sender, EventArgs e)
         {
+            double a;
+            a = Convert.ToDouble(txtResult.Text) / Convert.ToDouble(100);
+            txtResult.Text = Convert.ToString(a);
+        }
 
+        private void btnlnx_Click(object sender, EventArgs e)
+        {
+            double lnx = Convert.ToDouble(txtResult.Text);
+            lnx = Math.Log(lnx);
+            txtResult.Text = Convert.ToString(lnx);
+        }
+
+        private void btnBin_Click(object sender, EventArgs e)
+        {
+            int a = int.Parse(txtResult.Text);
+            txtResult.Text = Convert.ToString(a, 2);
+        }
+
+        private void btnHex_Click(object sender, EventArgs e)
+        {
+            int a = int.Parse(txtResult.Text);
+            txtResult.Text = Convert.ToString(a, 16);
         }
     }
 }

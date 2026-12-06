@@ -505,6 +505,7 @@
             btnHex.TabIndex = 25;
             btnHex.Text = "Hex";
             btnHex.UseVisualStyleBackColor = false;
+            btnHex.Click += btnHex_Click;
             // 
             // btnBin
             // 
@@ -517,6 +518,7 @@
             btnBin.TabIndex = 31;
             btnBin.Text = "Bin";
             btnBin.UseVisualStyleBackColor = false;
+            btnBin.Click += btnBin_Click;
             // 
             // btnLog_Inverse
             // 
@@ -529,6 +531,7 @@
             btnLog_Inverse.TabIndex = 31;
             btnLog_Inverse.Text = "ln x";
             btnLog_Inverse.UseVisualStyleBackColor = false;
+            btnLog_Inverse.Click += btnlnx_Click;
             // 
             // Form1
             // 
