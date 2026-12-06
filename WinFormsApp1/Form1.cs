@@ -47,7 +47,7 @@ namespace WinFormsApp1
             }
         }
 
-        
+
 
 
 
@@ -59,11 +59,11 @@ namespace WinFormsApp1
             {
                 case "+":
                     txtResult.Text = (enterFirstValue + enterSecondValue).ToString();
-                break;
+                    break;
 
                 case "-":
                     txtResult.Text = (enterFirstValue - enterSecondValue).ToString();
-                break;
+                    break;
 
                 case "*":
                     txtResult.Text = (enterFirstValue * enterSecondValue).ToString();
@@ -74,14 +74,14 @@ namespace WinFormsApp1
                     break;
 
                 default:
-                break;
+                    break;
 
             }
         }
 
         private void btnPie_Click(object sender, EventArgs e)
         {
-
+            txtResult.Text = "3.141592653589976323";
         }
 
         private void EnterNumbers(object sender, EventArgs e)

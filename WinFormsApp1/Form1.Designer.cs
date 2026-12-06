@@ -49,6 +49,21 @@
             btn8 = new Button();
             btn9 = new Button();
             btnPie = new Button();
+            btnSin = new Button();
+            btnTan = new Button();
+            btnLog = new Button();
+            btnCos = new Button();
+            btnTanh = new Button();
+            btnExp = new Button();
+            btnSinh = new Button();
+            btnx = new Button();
+            btnCosh = new Button();
+            butnSqrt = new Button();
+            btnPercent = new Button();
+            btnCube = new Button();
+            btnHex = new Button();
+            btnBin = new Button();
+            btnLog_Inverse = new Button();
             SuspendLayout();
             // 
             // btnDel
@@ -70,7 +85,7 @@
             txtResult.Location = new Point(25, 22);
             txtResult.Multiline = true;
             txtResult.Name = "txtResult";
-            txtResult.Size = new Size(652, 39);
+            txtResult.Size = new Size(629, 39);
             txtResult.TabIndex = 18;
             txtResult.Text = "0";
             txtResult.TextAlign = HorizontalAlignment.Right;
@@ -104,7 +119,7 @@
             // btnAdd
             // 
             btnAdd.BackColor = SystemColors.ButtonHighlight;
-            btnAdd.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnAdd.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnAdd.ForeColor = SystemColors.MenuHighlight;
             btnAdd.Location = new Point(280, 67);
             btnAdd.Name = "btnAdd";
@@ -143,7 +158,7 @@
             // btnMinus
             // 
             btnMinus.BackColor = SystemColors.ButtonHighlight;
-            btnMinus.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnMinus.Font = new Font("Microsoft Sans Serif", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnMinus.ForeColor = SystemColors.MenuHighlight;
             btnMinus.Location = new Point(280, 129);
             btnMinus.Name = "btnMinus";
@@ -222,7 +237,7 @@
             // btnMultipy
             // 
             btnMultipy.BackColor = SystemColors.ButtonHighlight;
-            btnMultipy.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnMultipy.Font = new Font("Microsoft Sans Serif", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnMultipy.ForeColor = SystemColors.MenuHighlight;
             btnMultipy.Location = new Point(280, 191);
             btnMultipy.Name = "btnMultipy";
@@ -261,7 +276,7 @@
             // btnEquals
             // 
             btnEquals.BackColor = SystemColors.ButtonHighlight;
-            btnEquals.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnEquals.Font = new Font("Microsoft Sans Serif", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnEquals.ForeColor = SystemColors.MenuHighlight;
             btnEquals.Location = new Point(280, 315);
             btnEquals.Name = "btnEquals";
@@ -323,11 +338,200 @@
             btnPie.UseVisualStyleBackColor = false;
             btnPie.Click += btnPie_Click;
             // 
+            // btnSin
+            // 
+            btnSin.BackColor = SystemColors.ButtonHighlight;
+            btnSin.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnSin.ForeColor = SystemColors.MenuHighlight;
+            btnSin.Location = new Point(405, 69);
+            btnSin.Name = "btnSin";
+            btnSin.Size = new Size(79, 56);
+            btnSin.TabIndex = 25;
+            btnSin.Text = "Sin";
+            btnSin.UseVisualStyleBackColor = false;
+            // 
+            // btnTan
+            // 
+            btnTan.BackColor = SystemColors.ButtonHighlight;
+            btnTan.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnTan.ForeColor = SystemColors.MenuHighlight;
+            btnTan.Location = new Point(405, 194);
+            btnTan.Name = "btnTan";
+            btnTan.Size = new Size(79, 56);
+            btnTan.TabIndex = 31;
+            btnTan.Text = "Tan";
+            btnTan.UseVisualStyleBackColor = false;
+            // 
+            // btnLog
+            // 
+            btnLog.BackColor = SystemColors.ButtonHighlight;
+            btnLog.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnLog.ForeColor = SystemColors.MenuHighlight;
+            btnLog.Location = new Point(405, 253);
+            btnLog.Name = "btnLog";
+            btnLog.Size = new Size(79, 56);
+            btnLog.TabIndex = 31;
+            btnLog.Text = "Log";
+            btnLog.UseVisualStyleBackColor = false;
+            // 
+            // btnCos
+            // 
+            btnCos.BackColor = SystemColors.ButtonHighlight;
+            btnCos.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnCos.ForeColor = SystemColors.MenuHighlight;
+            btnCos.Location = new Point(405, 132);
+            btnCos.Name = "btnCos";
+            btnCos.Size = new Size(79, 56);
+            btnCos.TabIndex = 31;
+            btnCos.Text = "Cos";
+            btnCos.UseVisualStyleBackColor = false;
+            // 
+            // btnTanh
+            // 
+            btnTanh.BackColor = SystemColors.ButtonHighlight;
+            btnTanh.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnTanh.ForeColor = SystemColors.MenuHighlight;
+            btnTanh.Location = new Point(490, 194);
+            btnTanh.Name = "btnTanh";
+            btnTanh.Size = new Size(79, 56);
+            btnTanh.TabIndex = 25;
+            btnTanh.Text = "Tanh";
+            btnTanh.UseVisualStyleBackColor = false;
+            // 
+            // btnExp
+            // 
+            btnExp.BackColor = SystemColors.ButtonHighlight;
+            btnExp.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnExp.ForeColor = SystemColors.MenuHighlight;
+            btnExp.Location = new Point(490, 253);
+            btnExp.Name = "btnExp";
+            btnExp.Size = new Size(79, 56);
+            btnExp.TabIndex = 31;
+            btnExp.Text = "Exp";
+            btnExp.UseVisualStyleBackColor = false;
+            // 
+            // btnSinh
+            // 
+            btnSinh.BackColor = SystemColors.ButtonHighlight;
+            btnSinh.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnSinh.ForeColor = SystemColors.MenuHighlight;
+            btnSinh.Location = new Point(490, 69);
+            btnSinh.Name = "btnSinh";
+            btnSinh.Size = new Size(79, 56);
+            btnSinh.TabIndex = 25;
+            btnSinh.Text = "Sinh";
+            btnSinh.UseVisualStyleBackColor = false;
+            // 
+            // btnx
+            // 
+            btnx.BackColor = SystemColors.ButtonHighlight;
+            btnx.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnx.ForeColor = SystemColors.MenuHighlight;
+            btnx.Location = new Point(575, 132);
+            btnx.Name = "btnx";
+            btnx.Size = new Size(79, 56);
+            btnx.TabIndex = 25;
+            btnx.Text = "x²";
+            btnx.UseVisualStyleBackColor = false;
+            // 
+            // btnCosh
+            // 
+            btnCosh.BackColor = SystemColors.ButtonHighlight;
+            btnCosh.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnCosh.ForeColor = SystemColors.MenuHighlight;
+            btnCosh.Location = new Point(490, 132);
+            btnCosh.Name = "btnCosh";
+            btnCosh.Size = new Size(79, 56);
+            btnCosh.TabIndex = 31;
+            btnCosh.Text = "Cosh";
+            btnCosh.UseVisualStyleBackColor = false;
+            // 
+            // butnSqrt
+            // 
+            butnSqrt.BackColor = SystemColors.ButtonHighlight;
+            butnSqrt.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            butnSqrt.ForeColor = SystemColors.MenuHighlight;
+            butnSqrt.Location = new Point(575, 69);
+            butnSqrt.Name = "butnSqrt";
+            butnSqrt.Size = new Size(79, 56);
+            butnSqrt.TabIndex = 31;
+            butnSqrt.Text = "Sqrt";
+            butnSqrt.UseVisualStyleBackColor = false;
+            // 
+            // btnPercent
+            // 
+            btnPercent.BackColor = SystemColors.ButtonHighlight;
+            btnPercent.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnPercent.ForeColor = SystemColors.MenuHighlight;
+            btnPercent.Location = new Point(575, 253);
+            btnPercent.Name = "btnPercent";
+            btnPercent.Size = new Size(79, 56);
+            btnPercent.TabIndex = 25;
+            btnPercent.Text = "%";
+            btnPercent.UseVisualStyleBackColor = false;
+            // 
+            // btnCube
+            // 
+            btnCube.BackColor = SystemColors.ButtonHighlight;
+            btnCube.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnCube.ForeColor = SystemColors.MenuHighlight;
+            btnCube.Location = new Point(575, 194);
+            btnCube.Name = "btnCube";
+            btnCube.Size = new Size(79, 56);
+            btnCube.TabIndex = 31;
+            btnCube.Text = "x³";
+            btnCube.UseVisualStyleBackColor = false;
+            // 
+            // btnHex
+            // 
+            btnHex.BackColor = SystemColors.ButtonHighlight;
+            btnHex.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnHex.ForeColor = SystemColors.MenuHighlight;
+            btnHex.Location = new Point(575, 315);
+            btnHex.Name = "btnHex";
+            btnHex.Size = new Size(79, 56);
+            btnHex.TabIndex = 25;
+            btnHex.Text = "Hex";
+            btnHex.UseVisualStyleBackColor = false;
+            // 
+            // btnBin
+            // 
+            btnBin.BackColor = SystemColors.ButtonHighlight;
+            btnBin.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnBin.ForeColor = SystemColors.MenuHighlight;
+            btnBin.Location = new Point(490, 315);
+            btnBin.Name = "btnBin";
+            btnBin.Size = new Size(79, 56);
+            btnBin.TabIndex = 31;
+            btnBin.Text = "Bin";
+            btnBin.UseVisualStyleBackColor = false;
+            // 
+            // btnLog_Inverse
+            // 
+            btnLog_Inverse.BackColor = SystemColors.ButtonHighlight;
+            btnLog_Inverse.Font = new Font("Microsoft Sans Serif", 9.75F, FontStyle.Bold);
+            btnLog_Inverse.ForeColor = SystemColors.MenuHighlight;
+            btnLog_Inverse.Location = new Point(405, 318);
+            btnLog_Inverse.Name = "btnLog_Inverse";
+            btnLog_Inverse.Size = new Size(79, 56);
+            btnLog_Inverse.TabIndex = 31;
+            btnLog_Inverse.Text = "ln x";
+            btnLog_Inverse.UseVisualStyleBackColor = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(689, 490);
+            Controls.Add(btnCube);
+            Controls.Add(butnSqrt);
+            Controls.Add(btnLog_Inverse);
+            Controls.Add(btnExp);
+            Controls.Add(btnCosh);
+            Controls.Add(btnBin);
+            Controls.Add(btnCos);
+            Controls.Add(btnLog);
+            Controls.Add(btnTan);
             Controls.Add(btnPie);
             Controls.Add(btnDiv);
             Controls.Add(btnMultipy);
@@ -338,8 +542,14 @@
             Controls.Add(btn6);
             Controls.Add(btn0);
             Controls.Add(btn2);
+            Controls.Add(btnHex);
             Controls.Add(btn1);
+            Controls.Add(btnPercent);
+            Controls.Add(btnx);
             Controls.Add(btn5);
+            Controls.Add(btnSinh);
+            Controls.Add(btnTanh);
+            Controls.Add(btnSin);
             Controls.Add(btn4);
             Controls.Add(btnAdd);
             Controls.Add(btn9);
@@ -379,5 +589,23 @@
         private Button btnEquals;
         private Button btnCE;
         private Button btnPie;
+        private Button btnSin;
+        private Button btnCube;
+        private Button btnLog_Inverse;
+        private Button button4;
+        private Button button5;
+        private Button btnTan;
+        private Button btnLog;
+        private Button button8;
+        private Button btnCos;
+        private Button btnTanh;
+        private Button btnExp;
+        private Button btnSinh;
+        private Button btnx;
+        private Button btnCosh;
+        private Button butnSqrt;
+        private Button btnPercent;
+        private Button btnHex;
+        private Button btnBin;
     }
 }
